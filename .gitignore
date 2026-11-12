@@ -1,0 +1,12 @@
+node_modules/
+.scratch/
+.context/
+*.log
+.DS_Store
+*.tsbuildinfo
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+.env*
+AGENTS.local.md

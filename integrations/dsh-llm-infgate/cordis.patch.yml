@@ -1,0 +1,4 @@
+# Mounts the infgate provider plugin over the profile root.
+- insert:
+    - id: llm-infgate
+      name: 'dsh-llm-infgate'
